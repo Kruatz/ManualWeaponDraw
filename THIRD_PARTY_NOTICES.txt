@@ -1,0 +1,6 @@
+Third-party notices
+===================
+
+DAOLib (https://github.com/Whocares66-Dev/DAOLib) is licensed under GPLv3; this plugin links it and is
+GPLv3 too (LICENSE). DAOLib in turn uses spdlog and Microsoft Detours (MIT licenses) and the
+DAOAddressLibrary; their notices are in the DAOLib source tree.
